@@ -1,2 +1,10 @@
-A list of community made translations:
-* Russian
+These translations were provided by the community, they may not be accurate or complete.
+
+# Installation
+1. Download the message.json file
+2. Put it into your JustLootIt plugins folder
+3. If the server is running use `/justlootit config reload true message`
+
+| Language | Author(s) | File | JLI Version |
+|----------|-----------|------|-------------|
+| Russian | cawylix | [message.json](https://github.com/user-attachments/files/17167735/message.json) | 1.8.3 |
