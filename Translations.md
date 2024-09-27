@@ -2,7 +2,7 @@ These translations were provided by the community, they may not be accurate or c
 
 ## Installation
 1. Download the message.json file
-2. Put it into your JustLootIt plugins folder
+2. Put it into your JustLootIt plugins folder (replace the message.json file)
 3. If the server is running use `/justlootit config reload true message`
 
 ## Translation list
