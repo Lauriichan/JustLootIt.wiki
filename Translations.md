@@ -10,3 +10,6 @@ These translations were provided by the community, they may not be accurate or c
 | Language | Author(s) | File | JLI Version |
 |----------|-----------|------|-------------|
 | Russian | cawylix | [message.json](https://github.com/user-attachments/files/17167735/message.json) | 1.8.3 |
+
+## Contribute
+To contribute simply (open an translation issue)[https://github.com/Lauriichan/JustLootIt/issues/new?assignees=&labels=Translation&projects=&template=06-contribute-translation.yml] and provide your translation files there.
