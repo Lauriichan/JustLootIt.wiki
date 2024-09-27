@@ -5,6 +5,8 @@ These translations were provided by the community, they may not be accurate or c
 2. Put it into your JustLootIt plugins folder
 3. If the server is running use `/justlootit config reload true message`
 
+# Translation list
+
 | Language | Author(s) | File | JLI Version |
 |----------|-----------|------|-------------|
 | Russian | cawylix | [message.json](https://github.com/user-attachments/files/17167735/message.json) | 1.8.3 |
