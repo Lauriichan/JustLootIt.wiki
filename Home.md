@@ -1,1 +1,1 @@
-Welcome to the JustLootIt wiki!
+Only hosts [translations](Translations) for now.
