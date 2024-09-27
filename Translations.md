@@ -1,11 +1,11 @@
 These translations were provided by the community, they may not be accurate or complete.
 
-# Installation
+## Installation
 1. Download the message.json file
 2. Put it into your JustLootIt plugins folder
 3. If the server is running use `/justlootit config reload true message`
 
-# Translation list
+## Translation list
 
 | Language | Author(s) | File | JLI Version |
 |----------|-----------|------|-------------|
