@@ -22,10 +22,10 @@ In the config this path would look like this: <br>
 In this section you will find all main configs.<br>
 These can be found in `plugins/JustLootIt`.
 
-* [`plugin.json`](#plugin.json)
-* [`config.json`](#config.json)
-* [`message.json`](#message.json)
-* [`refresh_groups.json`](#refresh_groups.json)
+* [`plugin.json`](#pluginjson)
+* [`config.json`](#configjson)
+* [`message.json`](#messagejson)
+* [`refresh_groups.json`](#refresh_groupsjson)
 <br>
 
 ### plugin.json
@@ -118,7 +118,7 @@ Lastly JustLootIt also has support for placeholders and message references.
 In this section you will find configs which are per-world.<br>
 You can find them in `plugins/JustLootIt/worlds/<world>`.<br>
 
-* [`settings.json`](#settings.json)
+* [`settings.json`](#settingsjson)
 <br>
 
 ### settings.json
