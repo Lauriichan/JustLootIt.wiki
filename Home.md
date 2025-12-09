@@ -7,16 +7,16 @@ You can find the config reference documentation here:
 * [`worlds/*/settings.json`](01-‐-Configuration#settingsjson)
 
 ### Translations
-You can get community translations [here](../02-‐-Translations)
+You can get community translations [here](02-‐-Translations)
 <br>
 
 ### Permissions
-The permissions reference can be found [here](../03-‐-Permissions)
+The permissions reference can be found [here](03-‐-Permissions)
 <br>
 
 ### Commands
-The command reference can be found [here](../04-‐-Commands)
+The command reference can be found [here](04-‐-Commands)
 <br>
 
 ### Frequently asked questions or encountered issues
-For common issues or frequently asked questions check [here](../05-‐-Common-Issues)
+For common issues or frequently asked questions check [here](05-‐-Common-Issues)
