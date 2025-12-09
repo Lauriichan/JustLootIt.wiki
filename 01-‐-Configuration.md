@@ -113,7 +113,7 @@ Lastly JustLootIt also has support for placeholders and message references.
 <b>COMING SOON</b>
 <br>
 
-### worlds
+## worlds
 
 In this section you will find configs which are per-world.<br>
 You can find them in `plugins/JustLootIt/worlds/<world>`.<br>
