@@ -1,5 +1,3 @@
-# Overview
-
 ### Configuration
 You can find the config reference documentation here:
 * [`plugin.json`](../Configuration/plugin.json)
