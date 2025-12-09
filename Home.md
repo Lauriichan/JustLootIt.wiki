@@ -22,8 +22,3 @@ The command reference can be found [here](../Commands)
 
 ### Frequently asked questions or encountered issues
 For common issues or frequently asked questions check [here](../Common-Issues)
-
----
-
-**You think something is missing or could be improved?<br>**
-**Tell me [here](https://github.com/Lauriichan/JustLootIt/issues/new/choose)!**
