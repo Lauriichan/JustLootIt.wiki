@@ -56,7 +56,7 @@ The **config.json** contains general settings.
 
 | Path | Description | Default value | Valid values |
 | ---- | ----------- | ------------- | ------------ |
-| `cache.player.size` | Sets the player inventory cache size. | `20` | Min: `1`<br>Max: `240` (`48` in 2.13.1 and below) |
+| `cache.player.size` | Sets the player inventory cache size. | `20` | Min: `1`<br>Max: `240` <sup>(`48` in 2.13.1 and below)<sup> |
 | `cache.player.timeout-inventory-days` | The amount of days a inventory should be kept in the inventory cache without being accessed. | `7` |  Min: `1`<br>Max: `2147483647` |
 | `cache.player.keep-in-memory` | The amount of seconds a cached inventory should be kept in RAM before it is being freed. | `120` | Min: `15`<br>Max: `3600` |
 | `cache.level.keep-file-open` | The amount of seconds a file should be kept open without access. (This is currently not being used for some reason and set to `180 seconds`, I think it was used before but it isn't at the time of writing this config) | `9000` | Min: `-2147483647`<br>Max: `2147483647` |
