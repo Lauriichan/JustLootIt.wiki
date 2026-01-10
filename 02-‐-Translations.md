@@ -11,6 +11,7 @@ These translations were provided by the community, they may not be accurate or c
 |----------|-----------|------|-------------|
 | Russian | cawylix | [message.json](https://github.com/user-attachments/files/17167735/message.json) | 1.8.3 |
 | Chinese | [SnowCutieOwO](https://github.com/SnowCutieOwO) | [message.json](https://github.com/user-attachments/files/21669158/message.json) | 2.6.3 |
+| Chinese | [GuangCaiYiYi](https://github.com/GuangCaiYiYi) | [message.json](https://github.com/user-attachments/files/24545210/message.json) | 2.15.1 |
 | Japanese | Jekyll | [message.json](https://github.com/user-attachments/files/23129908/message.json) | 2.9.1 |
 
 
