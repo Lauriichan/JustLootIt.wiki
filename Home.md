@@ -1,10 +1,6 @@
 ### Configuration
 You can find the config reference documentation here:
-* [`plugin.json`](01-‐-Configuration#pluginjson)
-* [`config.json`](01-‐-Configuration#configjson)
-* [`message.json`](01-‐-Configuration#messagejson)
-* [`refresh_groups.json`](01-‐-Configuration#refresh_groupsjson)
-* [`worlds/*/settings.json`](01-‐-Configuration#settingsjson)
+The config documenation can be found [right here](01-‐-Permissions)
 
 ### Translations
 You can get community translations [here](02-‐-Translations)
