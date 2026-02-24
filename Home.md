@@ -1,5 +1,4 @@
 ### Configuration
-You can find the config reference documentation here:
 The config documenation can be found [right here](01-‐-Permissions)
 
 ### Translations
