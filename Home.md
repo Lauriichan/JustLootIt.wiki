@@ -1,5 +1,5 @@
 ### Configuration
-The config documenation can be found [right here](01-‐-Permissions)
+The config documenation can be found [right here](01-‐-Configuration)
 
 ### Translations
 You can get community translations [here](02-‐-Translations)
